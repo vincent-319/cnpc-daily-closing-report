@@ -1,16 +1,16 @@
 # PetroChina A-share Daily Closing Report
 
-- Report date: 2026-12-03T17:55:00+08:00
+- Report date: 2026-12-05T00:41:39+08:00
 - JSON quote date: 2026-12-03
 - Stock/code: 中国石油 / 601857.SH
 - Open: 12.64 CNY
 - Close: 12.58 CNY
 - High: 12.76 CNY
 - Low: 12.42 CNY
-- Volume: 99.68 万
-- Source: eastmoney_push2his_kline
+- Volume: 9967.83 万
+- Source: yahoo_chart
 - Status/freshness: ok - 最新脚本抓取交易日收盘数据
-- fetched_at: 2026-12-03T17:55:00+08:00
+- fetched_at: 2026-12-05T00:41:39+08:00
 
 ## 简短结论
 
