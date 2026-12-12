@@ -1,13 +1,13 @@
 {
   "stock": "中国石油",
   "code": "601857.SH",
-  "date": "2026-12-10",
-  "open": 12.78,
-  "close": 12.18,
-  "high": 12.83,
-  "low": 12.16,
-  "volume": 2129303.0,
-  "fetched_at": "2026-12-11T09:14:08+08:00",
+  "date": "2026-12-11",
+  "open": 12.14,
+  "close": 12.06,
+  "high": 12.23,
+  "low": 11.94,
+  "volume": 1878380.0,
+  "fetched_at": "2026-12-12T09:15:30+08:00",
   "source": "eastmoney_push2his_kline",
   "status": "ok"
 }
